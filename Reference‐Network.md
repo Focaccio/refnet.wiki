@@ -1,0 +1,3 @@
+An ongoing development of reference material.
+Relevant to some aspects of IT work.
+Cheers...
